@@ -1,0 +1,3 @@
+# Corpus de artículos de prensa de los niños en el conflicto armado en Colombia 1992 a 1996
+Este corpus se creó como prototipo de experimentación de la clase de Diseño de Proyectos, contiene 53 artículos de 8 periódicos del país.
+La selección de los artículos se realizó cruzando categorías de búsqueda de criterios en el archivo digital de prensa del CINEP. Se usaron las categorías de búsqueda D8-6 correspondiente a Género, juventud e infancia - Niñas, niños, jóvenes, Derechos, Ley de infancia, esta categoría se cruzó con la categoría B11 correspondiente al Conflicto armado y así generar resultados exactos.
